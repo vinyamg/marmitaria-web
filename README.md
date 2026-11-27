@@ -1,5 +1,7 @@
 # Marmitaria Web — Sistema de Gestão de Pedidos
+**Aplicação publicada:** https://vinyamg.github.io/marmitaria-web/
 
+**Repositório:** https://github.com/vinyamg/marmitaria-web
 ## 1. Sobre o projeto
 
 O Marmitaria Web é uma aplicação desenvolvida para auxiliar pequenas marmitarias no gerenciamento de pedidos, organização da cozinha, controle de entregas e acompanhamento financeiro.
