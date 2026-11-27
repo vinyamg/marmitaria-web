@@ -1,6 +1,6 @@
 # Marmitaria Web — Sistema de Gestão de Pedidos
-**Aplicação publicada:** https://vinyamg.github.io/marmitaria-web/
-
+**Aplicação publicada:** https://vinyamg.github.io/marmitaria-web/  
+**Quadro**: https://github.com/users/vinyamg/projects/2  
 **Repositório:** https://github.com/vinyamg/marmitaria-web
 ## 1. Sobre o projeto
 
